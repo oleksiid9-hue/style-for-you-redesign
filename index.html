@@ -2,6 +2,7 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Style For You — салон краси та академія перукарів">
 <meta property="og:description" content="Новий дизайн сайту: стрижки, фарбування, біозавивка, барбер-зал і навчання у Вінниці.">
@@ -506,18 +507,32 @@ body.bk-lock{overflow:hidden}
 @media(max-width:700px){.bk{padding:0}.bk-box{width:100%;height:100%;border-radius:0}.bk-top a{font-size:12px}}
 
 /* кнопки-картинки (Instagram, запис до майстра, навчання) */
-.ibtn{position:relative;display:block;width:min(calc(380*var(--s)),100%);border-radius:999px;overflow:hidden;-webkit-tap-highlight-color:transparent;box-shadow:0 calc(10*var(--s)) calc(24*var(--s)) rgba(20,30,25,.2);transition:transform .35s cubic-bezier(.2,.8,.2,1),filter .35s,box-shadow .35s}
+.ibtn{position:relative;display:block;width:min(calc(300*var(--s)),100%);border-radius:999px;overflow:hidden;-webkit-tap-highlight-color:transparent;box-shadow:0 calc(10*var(--s)) calc(24*var(--s)) rgba(20,30,25,.2);transition:transform .35s cubic-bezier(.2,.8,.2,1),filter .35s,box-shadow .35s}
 .ibtn img{display:block;width:100%;height:auto;pointer-events:none;user-select:none}
 .ibtn-ig{margin:0 auto}
 .ibtn-team{margin:calc(22*var(--s)) 0 calc(18*var(--s))}
-.ibtn-learn{width:min(calc(440*var(--s)),100%);margin:calc(24*var(--s)) 0 0;box-shadow:0 calc(12*var(--s)) calc(28*var(--s)) rgba(0,0,0,.32)}
+.ibtn-learn{width:min(calc(330*var(--s)),100%);margin:calc(24*var(--s)) 0 0;box-shadow:0 calc(12*var(--s)) calc(28*var(--s)) rgba(0,0,0,.32)}
 .ibtn:after{content:"";position:absolute;top:10%;bottom:10%;left:-30%;width:20%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.42),transparent);transform:skewX(-22deg);pointer-events:none;animation:fshine2 6s ease-in-out infinite}
 .ibtn-team:after{animation-delay:1.2s}.ibtn-learn:after{animation-delay:2.4s}
 @media (hover:hover){.ibtn:hover{transform:translateY(-4px);filter:brightness(1.08) saturate(1.05);box-shadow:0 calc(16*var(--s)) calc(32*var(--s)) rgba(20,30,25,.28),0 0 calc(18*var(--s)) rgba(233,200,130,.45)}.ibtn:hover:after{animation-duration:1.4s}}
 .ibtn:active{transform:scale(.96)!important;filter:brightness(.93)}
 .ibtn:focus-visible{outline:2px solid #e9cf93;outline-offset:3px}
 .ibtn.tap{animation:ftap .45s ease}
-@media (max-width:640px){.ibtn,.ibtn-learn{width:min(100%,360px)}}
+.ibtn-kurs,.ibtn-ig2{width:min(calc(320*var(--s)),100%)}
+.ibtn-kurs:after{animation-delay:.6s}.ibtn-ig2:after{animation-delay:1.8s}
+@media (max-width:640px){.ibtn{width:min(100%,300px)}.ibtn-learn,.ibtn-kurs,.ibtn-ig2{width:min(100%,320px)}}
+/* плаваюча кнопка: відблиск і світіння тільки в межах капсули, без прямокутників; трохи яскравіша */
+.fabs.fimg a:after{animation-name:fshine3!important;top:14%!important;bottom:14%!important}
+@keyframes fshine3{0%,55%{left:6%;opacity:0}60%{opacity:1}80%{opacity:1}85%,100%{left:76%;opacity:0}}
+.fabs.fimg img{filter:saturate(1.15) contrast(1.06) brightness(1.05)}
+@media (hover:hover){.fabs.fimg a:hover{filter:brightness(1.12) saturate(1.05)!important;transform:translateY(-2px)}}
+.fabs.fimg a:focus-visible{filter:brightness(1.15)!important}
+.fabs.fimg{width:min(calc(340*var(--s)),calc(100vw - 24px))!important}
+@media (max-width:640px){.fabs.fimg{width:min(330px,calc(100vw - 20px))!important}}
+/* великий напис у підвалі не ширший за екран телефону */
+@media (max-width:640px){.ft-big{font-size:11vw!important}}
+.ft-big{max-width:100%;overflow:hidden}
+@media (max-width:640px){html body .emb h1 .emb-name{font-size:9.6vw!important}html body .hero{grid-template-columns:minmax(0,1fr)!important}html body .logo b{font-size:16px!important;white-space:nowrap;letter-spacing:.08em!important}}
 @media (prefers-reduced-motion:reduce){.ibtn:after{display:none}}
 </style>
 <style>
@@ -1439,8 +1454,8 @@ html.shot .fabs.fimg{display:none}
       </div>
       <div class="cert"><span class="cert-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.8-1.5 7.2 5-2.6 5 2.6-1.5-7.2"/><path d="m9.7 9 1.6 1.6 3-3.2"/></svg></span><span class="cert-tx"><small>Окремо по завершенню навчання</small><b>Сертифікат Style For You Academy</b><span>Підтверджує вашу кваліфікацію: його можна показати роботодавцю чи клієнтам.</span></span></div>
       <div class="sc-cta">
-        <a class="hb hb-gold" href="tel:+380985733992"><span class="hb-ic"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><span class="hb-tx"><b>Дізнатися про курс</b><small>Дзвінок в академію</small></span><span class="hb-ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-        <a class="hb hb-ig" href="https://www.instagram.com/salon_style_for_you/" target="_blank" rel="noopener"><span class="hb-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></span><span class="hb-tx"><b>Написати в Instagram</b><small>@salon_style_for_you</small></span></a>
+        <a class="ibtn ibtn-kurs" href="tel:+380985733992"><img src="img/btn-kurs.webp" width="760" height="162" alt="Дізнатися про курс. Дзвінок в академію" draggable="false"></a>
+        <a class="ibtn ibtn-ig2" href="https://www.instagram.com/salon_style_for_you/" target="_blank" rel="noopener"><img src="img/btn-ig2.webp" width="760" height="160" alt="Написати в Instagram, @salon_style_for_you" draggable="false"></a>
         <p class="sc-models"><span>✦</span>Шукаємо моделей на навчання: стрижки й фарбування дешевше, ніж у салоні.</p>
       </div>
     </div>
