@@ -2,7 +2,6 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Style For You — салон краси та академія перукарів">
 <meta property="og:description" content="Новий дизайн сайту: стрижки, фарбування, біозавивка, барбер-зал і навчання у Вінниці.">
@@ -1163,6 +1162,18 @@ html.shot .fabs.fimg{display:none}
 }
 .rv-body>div:last-child{min-width:0}
 @media (min-width:1101px){.rv-body>.rv-vid{grid-column:1;grid-row:1/span 2;align-self:center}.rv-body>.revs,.rv-body>.rv-dots{grid-column:2}.rv-school .rv-body>.rv-vid{grid-column:2}.rv-school .rv-body>.revs,.rv-school .rv-body>.rv-dots{grid-column:1}}
+#reviews .sh{align-items:center;flex-wrap:wrap;gap:calc(16*var(--s))}
+.gbadge{display:inline-flex;align-items:center;gap:calc(12*var(--s));padding:calc(12*var(--s)) calc(20*var(--s)) calc(12*var(--s)) calc(14*var(--s));background:#fffdf9;border:1px solid rgba(201,162,92,.55);border-radius:999px;box-shadow:0 calc(10*var(--s)) calc(26*var(--s)) rgba(31,58,48,.10);text-decoration:none;color:var(--green);transition:transform .25s,box-shadow .25s}
+.gbadge:hover{transform:translateY(-2px);box-shadow:0 calc(14*var(--s)) calc(30*var(--s)) rgba(31,58,48,.16)}
+.gbadge .g{width:calc(30*var(--s));height:calc(30*var(--s));flex:none}
+.gbadge .gnum{font:600 calc(34*var(--s))/1 var(--hf);color:var(--green)}
+.gbadge .gst{position:relative;display:inline-block;font-size:calc(18*var(--s));line-height:1;letter-spacing:2px;color:#e3d6c4}
+.gbadge .gst:before{content:"★★★★★"}
+.gbadge .gst i{position:absolute;left:0;top:0;width:var(--p);overflow:hidden;white-space:nowrap;color:#d9a640;font-style:normal}
+.gbadge .gst i:before{content:"★★★★★"}
+.gbadge .gtx{display:flex;flex-direction:column;font:500 calc(12.5*var(--s))/1.35 var(--bf);color:#7a6f63}
+.gbadge .gtx b{font-weight:700;font-size:calc(14*var(--s));color:var(--green)}
+@media (max-width:640px){.gbadge{padding:10px 16px 10px 12px;gap:10px}.gbadge .gtx{font-size:12px}.gbadge .gtx b{font-size:13.5px}}
 </style>
 </head>
 <body>
@@ -1400,6 +1411,14 @@ html.shot .fabs.fimg{display:none}
     <figure data-g="m"><div class="ph"><img src="img/m-crop.jpg" alt="Текстурна чоловіча стрижка"></div></figure>
     <figure data-g="m"><div class="ph"><img src="img/m-beard2.jpg" alt="Стрижка й борода"></div></figure>
     <figure data-g="m"><div class="ph"><img src="img/curl-man.jpg" alt="Біозавивка для хлопця"></div></figure>
+    <figure data-g="w"><div class="ph"><img src="img/w-silver.jpg" alt="Холодний блонд"></div></figure>
+    <figure data-g="w"><div class="ph"><img src="img/w-long1.jpg" alt="Рівний колір на довге волосся"></div></figure>
+    <figure data-g="w"><div class="ph"><img src="img/w-brunette.jpg" alt="Укладка на довге волосся"></div></figure>
+    <figure data-g="w"><div class="ph"><img src="img/curl-long.jpg" alt="Біозавивка на довге волосся"></div></figure>
+    <figure data-g="w"><div class="ph"><img src="img/w-dark.jpg" alt="Глибокий темний колір"></div></figure>
+    <figure data-g="w"><div class="ph"><img src="img/w-long2.jpg" alt="Темне волосся з блиском"></div></figure>
+    <figure data-g="w"><div class="ph"><img src="img/w-straight.jpg" alt="Гладке довге волосся"></div></figure>
+    <figure data-g="m"><div class="ph"><img src="img/m-fade.jpg" alt="Чоловіча стрижка з фейдом"></div></figure>
   </div>
   <div class="deck-wrap"><div class="deck" tabindex="0" aria-label="Роботи, гортайте вбік"></div><div class="deck-dots" aria-hidden="true"></div><button type="button" class="dk-arr dk-prev" data-d="-1" aria-label="Попередня робота"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="dk-arr dk-next" data-d="1" aria-label="Наступна робота"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><p class="deck-hint">Гортайте вбік</p></div>
   <div class="pnote wk-more" style="justify-content:center"><a class="ibtn ibtn-ig" href="https://www.instagram.com/salon_style_for_you/" target="_blank" rel="noopener"><img src="img/btn-ig.webp" width="359" height="128" alt="Більше робіт в Instagram, @salon_style_for_you" draggable="false"></a></div>
@@ -1483,6 +1502,7 @@ html.shot .fabs.fimg{display:none}
 <section id="reviews">
   <div class="sh">
     <div><h2>Відгуки про наших майстрів <i>і академію</i></h2></div>
+    <a class="gbadge" href="https://www.google.com/maps/search/?api=1&amp;query=Style+for+you+%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82+%D0%AE%D0%BD%D0%BE%D1%81%D1%82%D1%96+44+%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F" target="_blank" rel="noopener" aria-label="Рейтинг 4,6 з 5 у Google, 296 відгуків"><svg class="g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.6l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.6 5.4 2.6 13.2l7.8 6.1C12.3 13.5 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.5 5.8c4.4-4 6.8-10 6.8-17.2z"/><path fill="#FBBC05" d="M10.4 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.8-6.1C.9 16.5 0 20.1 0 24s.9 7.5 2.6 10.8l7.8-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.9 2.3-8.4 2.3-6.3 0-11.7-4-13.6-9.7l-7.8 6.1C6.6 42.6 14.6 48 24 48z"/></svg><span class="gnum">4,6</span><span class="gst"><i style="--p:92%"></i></span><span class="gtx"><b>296 відгуків у Google</b>Читати всі відгуки →</span></a>
   </div>
   <div class="rv-grp"><h3 class="rv-h"><span class="rv-ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></span>Клієнти салону</h3>
   <div class="rv-body"><div class="rv-vid"><video src="vid/rv-curls.mp4" poster="vid/rv-curls.jpg" muted loop playsinline preload="none" aria-label="Клієнтка з біозавивкою"></video></div>
