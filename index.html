@@ -1131,6 +1131,15 @@ html.shot .fabs.fimg{display:none}
 .fabs.fimg{aspect-ratio:674/144!important;filter:drop-shadow(0 8px 16px rgba(10,20,15,.28))}
 .fabs.fimg a{--l:polygon(0 0,57.2% 0,46.6% 100%,0 100%)!important;--r:polygon(57.2% 0,100% 0,100% 100%,46.6% 100%)!important}
 .fabs.fimg a:after{top:12%!important;bottom:12%!important}
+/* об'ємна кнопка з двох окремих половин (Google Flow) */
+.fabs.fimg.fsplit{aspect-ratio:2211/406!important}
+.fabs.fimg.fsplit a{inset:0 auto 0 auto;top:0;bottom:0;height:100%;clip-path:none!important}
+.fabs.fimg.fsplit .f-book{left:0;width:53.78%;clip-path:polygon(0 0,100% 0,85% 100%,0 100%)!important;transform-origin:30% 50%}
+.fabs.fimg.fsplit .f-learn{left:45.73%;width:54.27%;clip-path:polygon(15% 0,100% 0,100% 100%,0 100%)!important;transform-origin:70% 50%}
+.fabs.fimg.fsplit a:after{display:none!important}
+.fabs.fimg.fsplit img{width:100%;height:100%;object-fit:contain;filter:none}
+@media (hover:hover){.fabs.fimg.fsplit a:hover{transform:translateY(-3px) scale(1.03)!important;filter:brightness(1.1) saturate(1.06)!important;z-index:2}}
+.fabs.fimg.fsplit a:active{transform:scale(.95)!important;filter:brightness(.92)!important}
 
 /* v49: підкладка під відео клієнтів — зелена, щоб не зливалась із рожевим фоном */
 .rv-grp:not(.rv-school) .rv-vid:before{background:linear-gradient(135deg,#2f5446,#1f3a30 60%,#15291f)!important}
@@ -1174,6 +1183,13 @@ html.shot .fabs.fimg{display:none}
 .gbadge .gtx{display:flex;flex-direction:column;font:500 calc(12.5*var(--s))/1.35 var(--bf);color:#7a6f63}
 .gbadge .gtx b{font-weight:700;font-size:calc(14*var(--s));color:var(--green)}
 @media (max-width:640px){.gbadge{padding:10px 16px 10px 12px;gap:10px}.gbadge .gtx{font-size:12px}.gbadge .gtx b{font-size:13.5px}}
+.fabs.fimg.f3{aspect-ratio:674/144!important}
+.fabs.fimg.f3 a{--l:polygon(0 0,56.8% 0,46.9% 100%,0 100%)!important;--r:polygon(56.8% 0,100% 0,100% 100%,46.9% 100%)!important}
+.fabs.fimg.f3 a:after{display:none!important}
+.fabs.fimg.f3 a img{filter:none}
+.fabs.fimg.f3 .f-frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;user-select:none;z-index:3;filter:none}
+@media (hover:hover){.fabs.fimg.f3 a:hover{transform:translateY(-2px)!important;filter:brightness(1.12) saturate(1.05)!important}}
+.fabs.fimg.f3 a:active{transform:scale(.96)!important;filter:brightness(.94)!important}
 </style>
 </head>
 <body>
@@ -1585,9 +1601,10 @@ html.shot .fabs.fimg{display:none}
   <div class="copy"><span>© 2026 Style For You</span><span>Салон краси · барбершоп · академія</span></div>
 </footer>
 
-<nav class="fabs fimg" id="fabs" aria-label="Швидкий перехід">
-  <a class="f-book" href="#about" aria-label="Салон — записатися"><img src="img/fab-btn.webp" alt="" draggable="false"></a>
-  <a class="f-learn" href="#school" aria-label="Академія — навчання"><img src="img/fab-btn.webp" alt="" draggable="false"></a>
+<nav class="fabs fimg f3" id="fabs" aria-label="Швидкий перехід">
+  <a class="f-book" href="#about" aria-label="Салон — записатися"><img src="img/fab-l.webp" alt="" draggable="false"></a>
+  <a class="f-learn" href="#school" aria-label="Академія — навчання"><img src="img/fab-r.webp" alt="" draggable="false"></a>
+  <img class="f-frame" src="img/fab-frame.webp" alt="" draggable="false">
 </nav>
 
 <script>
