@@ -504,6 +504,21 @@ footer .copy{display:flex;justify-content:space-between;gap:calc(16*var(--s));fl
 .bk iframe{flex:1;width:100%;border:0;background:#fff}
 body.bk-lock{overflow:hidden}
 @media(max-width:700px){.bk{padding:0}.bk-box{width:100%;height:100%;border-radius:0}.bk-top a{font-size:12px}}
+
+/* кнопки-картинки (Instagram, запис до майстра, навчання) */
+.ibtn{position:relative;display:block;width:min(calc(380*var(--s)),100%);border-radius:999px;overflow:hidden;-webkit-tap-highlight-color:transparent;box-shadow:0 calc(10*var(--s)) calc(24*var(--s)) rgba(20,30,25,.2);transition:transform .35s cubic-bezier(.2,.8,.2,1),filter .35s,box-shadow .35s}
+.ibtn img{display:block;width:100%;height:auto;pointer-events:none;user-select:none}
+.ibtn-ig{margin:0 auto}
+.ibtn-team{margin:calc(22*var(--s)) 0 calc(18*var(--s))}
+.ibtn-learn{width:min(calc(440*var(--s)),100%);margin:calc(24*var(--s)) 0 0;box-shadow:0 calc(12*var(--s)) calc(28*var(--s)) rgba(0,0,0,.32)}
+.ibtn:after{content:"";position:absolute;top:10%;bottom:10%;left:-30%;width:20%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.42),transparent);transform:skewX(-22deg);pointer-events:none;animation:fshine2 6s ease-in-out infinite}
+.ibtn-team:after{animation-delay:1.2s}.ibtn-learn:after{animation-delay:2.4s}
+@media (hover:hover){.ibtn:hover{transform:translateY(-4px);filter:brightness(1.08) saturate(1.05);box-shadow:0 calc(16*var(--s)) calc(32*var(--s)) rgba(20,30,25,.28),0 0 calc(18*var(--s)) rgba(233,200,130,.45)}.ibtn:hover:after{animation-duration:1.4s}}
+.ibtn:active{transform:scale(.96)!important;filter:brightness(.93)}
+.ibtn:focus-visible{outline:2px solid #e9cf93;outline-offset:3px}
+.ibtn.tap{animation:ftap .45s ease}
+@media (max-width:640px){.ibtn,.ibtn-learn{width:min(100%,360px)}}
+@media (prefers-reduced-motion:reduce){.ibtn:after{display:none}}
 </style>
 <style>
 /* телефон: каталог послуг і картки робіт зі свайпом */
@@ -1132,6 +1147,7 @@ html.shot .fabs.fimg{display:none}
   .rv-school .rv-dots i{background:rgba(201,162,92,.4)}.rv-school .rv-dots i.on{background:#c9a25c}
 }
 .rv-body>div:last-child{min-width:0}
+@media (min-width:1101px){.rv-body>.rv-vid{grid-column:1;grid-row:1/span 2;align-self:center}.rv-body>.revs,.rv-body>.rv-dots{grid-column:2}.rv-school .rv-body>.rv-vid{grid-column:2}.rv-school .rv-body>.revs,.rv-school .rv-body>.rv-dots{grid-column:1}}
 </style>
 </head>
 <body>
@@ -1371,7 +1387,7 @@ html.shot .fabs.fimg{display:none}
     <figure data-g="m"><div class="ph"><img src="img/curl-man.jpg" alt="Біозавивка для хлопця"></div></figure>
   </div>
   <div class="deck-wrap"><div class="deck" tabindex="0" aria-label="Роботи, гортайте вбік"></div><div class="deck-dots" aria-hidden="true"></div><button type="button" class="dk-arr dk-prev" data-d="-1" aria-label="Попередня робота"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="dk-arr dk-next" data-d="1" aria-label="Наступна робота"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><p class="deck-hint">Гортайте вбік</p></div>
-  <div class="pnote wk-more" style="justify-content:center"><a class="cta-big cta-book cta-ig" href="https://www.instagram.com/salon_style_for_you/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f9ce34"/><stop offset=".5" stop-color="#ee2a7b"/><stop offset="1" stop-color="#6228d7"/></linearGradient></defs><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></span><span class="tx"><b>Більше робіт в Instagram</b><small>@salon_style_for_you</small></span><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+  <div class="pnote wk-more" style="justify-content:center"><a class="ibtn ibtn-ig" href="https://www.instagram.com/salon_style_for_you/" target="_blank" rel="noopener"><img src="img/btn-ig.webp" width="359" height="128" alt="Більше робіт в Instagram, @salon_style_for_you" draggable="false"></a></div>
 </section>
 
 <!-- про нас -->
@@ -1380,7 +1396,7 @@ html.shot .fabs.fimg{display:none}
     <div class="ph"><img src="img/tetiana.jpg" alt="Тетяна Ксендзова, арт-директорка салону Style For You" style="object-position:50% 20%"><div class="tag"><b>20+ років з кольором</b>Тетяна Ксендзова, арт-директорка</div></div>
     <div>
       <h2>Тетяна Ксендзова <i>та команда</i></h2>
-      <a class="cta-big cta-book cta-team" href="https://bookon.ua/s/salon_style_for_you" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></span><span class="tx"><b>Записатися до майстра</b><small>Онлайн через Bookon: майстер і вільний час</small></span><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="ibtn ibtn-team" href="https://bookon.ua/s/salon_style_for_you" target="_blank" rel="noopener"><img src="img/btn-team.webp" width="350" height="128" alt="Записатися до майстра. Онлайн через Bookon: майстер і вільний час" draggable="false"></a>
       <p class="lead">Арт-директорка й колористка. Понад 20 років фарбує, стриже й навчає майстрів.</p>
       <p>Тетяна сама веде складні фарбування, контролює роботу залу й навчає молодших майстрів. Тому в салоні можна потрапити і до досвідченого колориста, і до молодого майстра за доступнішою ціною, а за якістю стежить одна людина.</p>
       <p>У салоні також можна купити професійний догляд додому: Olioseta, Contempora, Nook.</p>
@@ -1414,7 +1430,7 @@ html.shot .fabs.fimg{display:none}
     <div>
       <div class="sc-badge"><span class="sc-seal sc-face"><img src="img/tetiana-face.jpg" alt="Тетяна Ксендзова, арт-директорка академії"></span><span class="sc-bt"><b>Академія перукарів</b><small class="sc-gold">Style For You Academy</small></span></div>
       <h2>Навчаємо професії <i>з нуля</i> і беремо на роботу</h2>
-      <a class="cta-big cta-learn" href="tel:+380985733992"><span class="ic"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><path d="M22 10v6"/></svg></span><span class="tx"><b>Записатися на навчання</b></span><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="ibtn ibtn-learn" href="tel:+380985733992"><img src="img/btn-learn.webp" width="760" height="196" alt="Записатися на навчання" draggable="false"></a>
       <p style="margin:calc(18*var(--s)) 0 calc(26*var(--s));opacity:.82">Навчання проходить у салоні, що працює: справжні клієнти, моделі й наставник поруч. Найкращих випускників запрошуємо в команду.</p>
       <div class="why">
         <div><b>Багато практики на моделях</b><span>Кожну стрижку й фарбування відпрацьовуєте на людях, а не лише на манекені.</span></div>
@@ -1536,7 +1552,7 @@ html.shot .fabs.fimg{display:none}
 
 <nav class="fabs fimg" id="fabs" aria-label="Швидкий перехід">
   <a class="f-book" href="#about" aria-label="Салон — записатися"><img src="img/fab-btn.webp" alt="" draggable="false"></a>
-  <a class="f-learn" href="#school" aria-label="Школа — навчання"><img src="img/fab-btn.webp" alt="" draggable="false"></a>
+  <a class="f-learn" href="#school" aria-label="Академія — навчання"><img src="img/fab-btn.webp" alt="" draggable="false"></a>
 </nav>
 
 <script>
@@ -1636,7 +1652,7 @@ document.addEventListener('click',function(e){if(!t.contains(e.target))set(false
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
 </script>
 <script>
-document.querySelectorAll('.fabs.fimg a').forEach(function(a){a.addEventListener('pointerdown',function(){a.classList.remove('tap');void a.offsetWidth;a.classList.add('tap');});});
+document.querySelectorAll('.fabs.fimg a,.ibtn').forEach(function(a){a.addEventListener('pointerdown',function(){a.classList.remove('tap');void a.offsetWidth;a.classList.add('tap');});});
 </script>
 <script>
 document.querySelectorAll('.rv-body .revs').forEach(function(r){
