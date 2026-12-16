@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Style For You — редизайн A + C</title>
-<meta name="twitter:card" content="summary_large_image">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">
-<meta property="og:image" content="https://oleksiid9-hue.github.io/style-for-you-redesign/og.jpg">
-<meta property="og:url" content="https://oleksiid9-hue.github.io/style-for-you-redesign/">
-<meta property="og:description" content="Новий дизайн сайту: стрижки, фарбування, біозавивка, барбер-зал і навчання у Вінниці.">
-<meta property="og:title" content="Style For You — салон краси та академія перукарів">
 <meta property="og:type" content="website">
+<meta property="og:title" content="Style For You — салон краси та академія перукарів">
+<meta property="og:description" content="Новий дизайн сайту: стрижки, фарбування, біозавивка, барбер-зал і навчання у Вінниці.">
+<meta property="og:url" content="https://oleksiid9-hue.github.io/style-for-you-redesign/">
+<meta property="og:image" content="https://oleksiid9-hue.github.io/style-for-you-redesign/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="Односторінковий сайт салону краси, барбершопу й академії перукарів. Показує послуги, прайс за залами, біозавивку, роботи, команду, курси, відгуки й контакти, з кнопками онлайн-запису. Світлий стиль: слонова кістка, темно-зелений і рожево-мідний акцент, засічковий заголовок.">
 <meta name="description" content="Стрижки, фарбування, біозавивка й барбер-зал у Вінниці на просп. Юності, 44. Академія перукарів і барберів від Тетяни Ксендзової. Онлайн-запис.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1112,7 +1112,7 @@ footer>.wv-f{position:absolute;left:0;right:0;top:calc(1px - var(--wh));height:v
 .rv-vid:before{content:"";position:absolute;z-index:-1;inset:calc(18*var(--s)) calc(-14*var(--s)) calc(-18*var(--s)) calc(18*var(--s));background:linear-gradient(135deg,#f6f1ea,#d9b3a2);transform:rotate(2.5deg)}
 .rv-school .rv-vid:before{inset:calc(18*var(--s)) calc(18*var(--s)) calc(-18*var(--s)) calc(-14*var(--s));background:linear-gradient(135deg,#f6e2ad,#c9a25c 55%,#a97a34);transform:rotate(-2.5deg)}
 .rv-vid:after{content:"";position:absolute;inset:calc(18*var(--s));border:1px solid rgba(246,226,173,.85);pointer-events:none;box-shadow:inset 0 0 0 1px rgba(169,122,52,.25)}
-@media (max-width:1100px){.rv-body,.rv-school .rv-body{grid-template-columns:1fr;gap:calc(28*var(--s))}.rv-vid,.rv-school .rv-vid{order:0;width:min(100%,calc(320*var(--s)));justify-self:center}}
+@media (max-width:900px){.rv-body,.rv-school .rv-body{grid-template-columns:1fr;gap:calc(28*var(--s))}.rv-vid,.rv-school .rv-vid{order:0;width:min(100%,calc(320*var(--s)));justify-self:center}}
 @media (max-width:640px){.rv-vid,.rv-school .rv-vid{width:72%;padding:calc(8*var(--s));margin:calc(10*var(--s)) auto calc(18*var(--s))}.rv-vid:before{inset:calc(14*var(--s)) calc(-10*var(--s)) calc(-14*var(--s)) calc(14*var(--s))}.rv-school .rv-vid:before{inset:calc(14*var(--s)) calc(14*var(--s)) calc(-14*var(--s)) calc(-10*var(--s))}.rv-vid:after{inset:calc(14*var(--s))}}
 
 
@@ -1139,7 +1139,7 @@ html.shot .fabs.fimg{display:none}
 @media (prefers-reduced-motion:reduce){.fabs.fimg a:after{display:none}}
 
 /* v47: відгуки на телефоні/планшеті — гортаються вбік, ширина як у відео */
-@media (max-width:1100px){
+@media (max-width:900px){
   .rv-body .revs{display:flex!important;flex-direction:row!important;gap:calc(14*var(--s))!important;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:calc(4*var(--s)) calc((100% - min(100%,calc(320*var(--s))))/2) calc(6*var(--s));margin:0!important;grid-template-columns:none!important}
   .rv-body .revs::-webkit-scrollbar{display:none}
   .rv-body .rev{flex:0 0 min(100%,calc(320*var(--s)))!important;width:auto!important;margin:0!important;scroll-snap-align:center}
@@ -1202,7 +1202,7 @@ html.shot .fabs.fimg{display:none}
 .rv-body .revs{display:flex!important;flex-direction:row!important;gap:calc(16*var(--s))!important;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;grid-template-columns:none!important}
 .rv-body .revs::-webkit-scrollbar{display:none}
 .rv-body .rev{scroll-snap-align:start}
-@media (min-width:1101px){
+@media (min-width:901px){
   .rv-body{min-width:0}.rv-body .revs{min-width:0}
   .rv-body .rev{flex:0 0 calc((100% - 16*var(--s))/2)!important}
   .rv-dots{display:flex!important;justify-content:center;gap:8px;margin-top:calc(16*var(--s))}
@@ -1211,7 +1211,7 @@ html.shot .fabs.fimg{display:none}
   .rv-school .rv-dots i{background:rgba(201,162,92,.4)}.rv-school .rv-dots i.on{background:#c9a25c}
 }
 .rv-body>div:last-child{min-width:0}
-@media (min-width:1101px){.rv-body>.rv-vid{grid-column:1;grid-row:1/span 2;align-self:center}.rv-body>.revs,.rv-body>.rv-dots{grid-column:2}.rv-school .rv-body>.rv-vid{grid-column:2}.rv-school .rv-body>.revs,.rv-school .rv-body>.rv-dots{grid-column:1}}
+@media (min-width:901px){.rv-body>.rv-vid{grid-column:1;grid-row:1/span 2;align-self:center}.rv-body>.revs,.rv-body>.rv-dots{grid-column:2}.rv-school .rv-body>.rv-vid{grid-column:2}.rv-school .rv-body>.revs,.rv-school .rv-body>.rv-dots{grid-column:1}}
 #reviews .sh{align-items:center;flex-wrap:wrap;gap:calc(16*var(--s))}
 .gbadge{display:inline-flex;align-items:center;gap:calc(12*var(--s));padding:calc(12*var(--s)) calc(20*var(--s)) calc(12*var(--s)) calc(14*var(--s));background:#fffdf9;border:1px solid rgba(201,162,92,.55);border-radius:999px;box-shadow:0 calc(10*var(--s)) calc(26*var(--s)) rgba(31,58,48,.10);text-decoration:none;color:var(--green);transition:transform .25s,box-shadow .25s}
 .gbadge:hover{transform:translateY(-2px);box-shadow:0 calc(14*var(--s)) calc(30*var(--s)) rgba(31,58,48,.16)}
