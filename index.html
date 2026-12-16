@@ -1195,6 +1195,25 @@ html.shot .fabs.fimg{display:none}
 .sc-cta{display:flex;flex-wrap:wrap;gap:calc(12*var(--s));align-items:center}
 .sc-cta .sc-models{flex-basis:100%}
 @media (max-width:640px){.nb{width:100%}}
+.acv{position:relative;overflow:hidden;padding:0;border:0;cursor:pointer;display:block;width:100%;font:inherit;color:#fff;text-align:left}
+.acv img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;transition:transform .6s ease}
+.acv:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,20,0) 45%,rgba(10,25,20,.82));pointer-events:none}
+.acv-play{position:absolute;left:50%;top:50%;width:calc(64*var(--s));height:calc(64*var(--s));margin:calc(-32*var(--s)) 0 0 calc(-32*var(--s));border-radius:50%;background:rgba(255,255,255,.22);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.55);display:grid;place-items:center;z-index:2;transition:transform .3s ease,background .3s ease;box-shadow:0 0 0 0 rgba(233,207,147,.5);animation:acvp 2.4s ease-out infinite}
+.acv-play svg{width:42%;height:42%;fill:#fff;margin-left:8%}
+.acv-cap{position:absolute;left:calc(14*var(--s));right:calc(14*var(--s));bottom:calc(14*var(--s));z-index:2;display:flex;flex-direction:column;gap:2px}
+.acv-cap b{font:500 calc(19*var(--s))/1.15 var(--hf,serif)}
+.acv-cap small{font-size:calc(12.5*var(--s));opacity:.85}
+.acv:focus-visible{outline:2px solid #e9cf93;outline-offset:3px}
+@media (hover:hover){.acv:hover img{transform:scale(1.05)}.acv:hover .acv-play{transform:scale(1.1);background:rgba(233,207,147,.45)}}
+@keyframes acvp{0%{box-shadow:0 0 0 0 rgba(233,207,147,.55)}70%{box-shadow:0 0 0 calc(16*var(--s)) rgba(233,207,147,0)}100%{box-shadow:0 0 0 0 rgba(233,207,147,0)}}
+@media (prefers-reduced-motion:reduce){.acv-play{animation:none}}
+.vbx{position:fixed;inset:0;z-index:200;background:rgba(8,18,14,.92);display:none;align-items:center;justify-content:center;padding:calc(20*var(--s))}
+.vbx.on{display:flex}
+.vbx-v{max-width:min(100%,480px);max-height:calc(100vh - 90px);width:auto;height:auto;border-radius:14px;background:#000;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.vbx-x{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+@media (max-width:640px){.acv-play{top:38%;width:calc(50*var(--s));height:calc(50*var(--s));margin:calc(-25*var(--s)) 0 0 calc(-25*var(--s))}.acv-cap{left:10px;right:10px;bottom:10px}.acv-cap b{font-size:16px}.acv-cap small{font-size:11.5px}}
+.acv-play{left:auto;top:calc(12*var(--s));right:calc(12*var(--s));margin:0;width:calc(52*var(--s));height:calc(52*var(--s))}
+@media (max-width:640px){.acv-play{top:10px;right:10px;margin:0;width:44px;height:44px}}
 </style>
 </head>
 <body>
@@ -1502,10 +1521,10 @@ html.shot .fabs.fimg{display:none}
       </div>
     </div>
     <div class="sc-ph">
-      <div class="ph sc-vid"><video src="vid/sc-grad-a.mp4" poster="vid/sc-grad-a.jpg" muted loop playsinline preload="none" aria-label="Вручення диплома випускниці"></video></div>
-      <div class="ph sc-vid" style="margin-top:calc(44*var(--s))"><video src="vid/sc-curl.mp4" poster="img/sc-curl-poster.jpg" muted loop playsinline preload="none" aria-label="Навчання біозавивки: процес і результат"></video></div>
-      <div class="ph sc-vid"><video src="vid/school.mp4" poster="vid/school.jpg" muted loop playsinline preload="none" aria-label="Навчання в школі: практика барберів і вручення дипломів"></video></div>
-      <div class="ph sc-vid" style="margin-top:calc(44*var(--s))"><video src="vid/sc-grad-b.mp4" poster="vid/sc-grad-b.jpg" muted loop playsinline preload="none" aria-label="Вручення диплома"></video></div>
+      <button type="button" class="ph sc-vid acv" data-v="vid/acad-1.mp4" aria-label="Дивитися відео: Вручення сертифіката"><img src="img/acad-1.jpg" alt="Вручення сертифіката. Випускниця академії" loading="lazy"><span class="acv-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="acv-cap"><b>Вручення сертифіката</b><small>Випускниця академії</small></span></button>
+      <button type="button" class="ph sc-vid acv" style="margin-top:calc(44*var(--s))" data-v="vid/acad-3.mp4" aria-label="Дивитися відео: Курс «Барбер»"><img src="img/acad-3.jpg" alt="Курс «Барбер». Учениця з наставницею" loading="lazy"><span class="acv-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="acv-cap"><b>Курс «Барбер»</b><small>Учениця з наставницею</small></span></button>
+      <button type="button" class="ph sc-vid acv" data-v="vid/acad-2.mp4" aria-label="Дивитися відео: Сертифікат у руках"><img src="img/acad-2.jpg" alt="Сертифікат у руках. Ще одна випускниця" loading="lazy"><span class="acv-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="acv-cap"><b>Сертифікат у руках</b><small>Ще одна випускниця</small></span></button>
+      <button type="button" class="ph sc-vid acv" style="margin-top:calc(44*var(--s))" data-v="vid/acad-4.mp4" aria-label="Дивитися відео: Слово директорки"><img src="img/acad-4.jpg" alt="Слово директорки. Запрошення на навчання" loading="lazy"><span class="acv-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="acv-cap"><b>Слово директорки</b><small>Запрошення на навчання</small></span></button>
     </div>
   </div>
   <details class="crs">
@@ -1726,7 +1745,7 @@ document.querySelectorAll('video.vlist').forEach(function(v){var l=v.dataset.lis
 </script>
 <script>
 /* відео: вантажимо й граємо лише видимі */
-(function(){var vs=document.querySelectorAll('video');if(!('IntersectionObserver' in window)){vs.forEach(function(v){v.preload='auto';v.play().catch(function(){});});return;}
+(function(){var vs=document.querySelectorAll('video:not(.vbx-v)');if(!('IntersectionObserver' in window)){vs.forEach(function(v){v.preload='auto';v.play().catch(function(){});});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.preload!=='auto')v.preload='auto';var p=v.play();if(p)p.catch(function(){});}else{v.pause();}});},{rootMargin:'200px 0px',threshold:0.01});
 vs.forEach(function(v){v.muted=true;io.observe(v);});})();
 /* відгуки: самі гортаються, після дотику продовжують */
@@ -1737,5 +1756,7 @@ function start(){clearInterval(t);t=setInterval(function(){if(document.hidden)re
 ['pointerdown','touchstart','wheel'].forEach(function(ev){r.addEventListener(ev,function(){clearInterval(t);clearTimeout(idle);idle=setTimeout(start,3000);},{passive:true});});
 start();});
 </script>
+<div class="vbx" id="vbx" role="dialog" aria-modal="true" aria-label="Відео академії"><button type="button" class="vbx-x" aria-label="Закрити відео">×</button><video class="vbx-v" controls playsinline preload="none"></video></div>
+<script>(function(){var b=document.getElementById("vbx"),v=b.querySelector("video");function cl(){v.pause();v.removeAttribute("src");v.load();b.classList.remove("on");document.body.style.overflow="";}document.querySelectorAll(".acv").forEach(function(c){c.addEventListener("click",function(){v.src=c.dataset.v;v.muted=false;b.classList.add("on");document.body.style.overflow="hidden";var p=v.play();if(p)p.catch(function(){});});});b.addEventListener("click",function(e){if(e.target!==v)cl();});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&b.classList.contains("on"))cl();});})();</script>
 </body>
 </html>
