@@ -1189,6 +1189,12 @@ html.shot .fabs.fimg{display:none}
 .fabs.fimg.f3 .f-frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;user-select:none;z-index:3;filter:none}
 @media (hover:hover){.fabs.fimg.f3 a:hover{transform:translateY(-2px)!important;filter:brightness(1.12) saturate(1.05)!important}}
 .fabs.fimg.f3 a:active{transform:scale(.96)!important;filter:brightness(.94)!important}
+.nb svg{width:calc(19*var(--s));height:calc(19*var(--s));fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.nb-team{margin:calc(22*var(--s)) 0 calc(18*var(--s))}
+.nb-learn{margin-top:calc(24*var(--s))}
+.sc-cta{display:flex;flex-wrap:wrap;gap:calc(12*var(--s));align-items:center}
+.sc-cta .sc-models{flex-basis:100%}
+@media (max-width:640px){.nb{width:100%}}
 </style>
 </head>
 <body>
@@ -1263,13 +1269,13 @@ html.shot .fabs.fimg{display:none}
     <div class="svc-scroll">
     <div class="svc-it" data-g="w"><img loading="lazy" src="img/tetiana.jpg" alt=""><div><b>Консультація колориста</b><small>Колір або біозавивка, 15 хвилин</small><em>Безкоштовно</em></div></div>
     <div class="svc-it" data-g="w"><img loading="lazy" src="img/w-dark.jpg" alt=""><div><b>Фарбування в один тон</b><small>Рівний колір від коренів до кінчиків</small></div></div>
-    <div class="svc-it" data-g="w"><img loading="lazy" src="img/w-silver.jpg" alt=""><div><b>Тотал блонд</b><small>З тонуванням і ботоксом</small></div></div>
-    <div class="svc-it" data-g="w"><img loading="lazy" src="img/w-balayage.jpg" alt=""><div><b>Балаяж і Air Touch</b><small>М’які переходи кольору</small></div></div>
+    <div class="svc-it" data-g="w"><img loading="lazy" src="img/s-blond.jpg" alt=""><div><b>Тотал блонд</b><small>З тонуванням і ботоксом</small></div></div>
+    <div class="svc-it" data-g="w"><img loading="lazy" src="img/s-balayage.jpg" alt=""><div><b>Балаяж і Air Touch</b><small>М’які переходи кольору</small></div></div>
     <div class="svc-it" data-g="w"><img loading="lazy" src="img/w-grey.jpg" alt=""><div><b>Камуфляж сивини</b><small>Природний колір без різкої межі</small></div></div>
-    <div class="svc-it" data-g="w"><img loading="lazy" src="img/w-color.jpg" alt=""><div><b>Вихід з чорного</b><small>3 етапи, з ботоксом і тонуванням</small></div></div>
-    <div class="svc-it" data-g="w"><img loading="lazy" src="img/curl-long.jpg" alt=""><div><b>Біозавивка</b><small>Кучері на коротке й довге волосся</small></div></div>
-    <div class="svc-it" data-g="w"><img loading="lazy" src="img/w-straight.jpg" alt=""><div><b>Ботокс і холодне відновлення</b><small>Гладкість і блиск надовго</small></div></div>
-    <div class="svc-it" data-g="w"><img loading="lazy" src="img/w-caramel.jpg" alt=""><div><b>Укладки й вечірні зачіски</b><small>«Голлівуд», локони, зачіски зі шпильками</small></div></div>
+    <div class="svc-it" data-g="w"><img loading="lazy" src="img/s-black.jpg" alt=""><div><b>Вихід з чорного</b><small>3 етапи, з ботоксом і тонуванням</small></div></div>
+    <div class="svc-it" data-g="w"><img loading="lazy" src="img/s-curl.jpg" alt=""><div><b>Біозавивка</b><small>Кучері на коротке й довге волосся</small></div></div>
+    <div class="svc-it" data-g="w"><img loading="lazy" src="img/s-botox.jpg" alt=""><div><b>Ботокс і холодне відновлення</b><small>Гладкість і блиск надовго</small></div></div>
+    <div class="svc-it" data-g="w"><img loading="lazy" src="img/s-style.jpg" alt=""><div><b>Укладки й вечірні зачіски</b><small>«Голлівуд», локони, зачіски зі шпильками</small></div></div>
     <div class="svc-it" data-g="m"><img loading="lazy" src="img/m-fade.jpg" alt=""><div><b>Фейди</b><small>Плавний перехід від нуля, укладання</small></div></div>
     <div class="svc-it" data-g="m"><img loading="lazy" src="img/m-classic.jpg" alt=""><div><b>Подовжені форми</b><small>Стрижка ножицями, класика</small></div></div>
     <div class="svc-it" data-g="m"><img loading="lazy" src="img/m-pattern.jpg" alt=""><div><b>Стрижка з малюнком</b><small>Виголені лінії, дитячі стрижки</small></div></div>
@@ -1438,7 +1444,7 @@ html.shot .fabs.fimg{display:none}
     <figure data-g="m"><div class="ph"><img src="img/m-fade.jpg" alt="Чоловіча стрижка з фейдом"></div></figure>
   </div>
   <div class="deck-wrap"><div class="deck" tabindex="0" aria-label="Роботи, гортайте вбік"></div><div class="deck-dots" aria-hidden="true"></div><button type="button" class="dk-arr dk-prev" data-d="-1" aria-label="Попередня робота"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="dk-arr dk-next" data-d="1" aria-label="Наступна робота"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><p class="deck-hint">Гортайте вбік</p></div>
-  <div class="pnote wk-more" style="justify-content:center"><a class="ibtn ibtn-ig" href="https://www.instagram.com/salon_style_for_you/" target="_blank" rel="noopener"><img src="img/btn-ig.webp" width="359" height="128" alt="Більше робіт в Instagram, @salon_style_for_you" draggable="false"></a></div>
+  <div class="pnote wk-more" style="justify-content:center"><a class="btn btn-line nb nb-ig" href="https://www.instagram.com/salon_style_for_you/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Більше робіт в Instagram</a></div>
 </section>
 
 <!-- про нас -->
@@ -1447,7 +1453,7 @@ html.shot .fabs.fimg{display:none}
     <div class="ph"><img src="img/tetiana.jpg" alt="Тетяна Ксендзова, арт-директорка салону Style For You" style="object-position:50% 20%"><div class="tag"><b>20+ років з кольором</b>Тетяна Ксендзова, арт-директорка</div></div>
     <div>
       <h2>Тетяна Ксендзова <i>та команда</i></h2>
-      <a class="ibtn ibtn-team" href="https://bookon.ua/s/salon_style_for_you" target="_blank" rel="noopener"><img src="img/btn-team.webp" width="350" height="128" alt="Записатися до майстра. Онлайн через Bookon: майстер і вільний час" draggable="false"></a>
+      <a class="btn btn-main nb nb-team" href="https://bookon.ua/s/salon_style_for_you" target="_blank" rel="noopener">Записатися до майстра</a>
       <p class="lead">Арт-директорка й колористка. Понад 20 років фарбує, стриже й навчає майстрів.</p>
       <p>Тетяна сама веде складні фарбування, контролює роботу залу й навчає молодших майстрів. Тому в салоні можна потрапити і до досвідченого колориста, і до молодого майстра за доступнішою ціною, а за якістю стежить одна людина.</p>
       <p>У салоні також можна купити професійний догляд додому: Olioseta, Contempora, Nook.</p>
@@ -1481,7 +1487,7 @@ html.shot .fabs.fimg{display:none}
     <div>
       <div class="sc-badge"><span class="sc-seal sc-face"><img src="img/tetiana-face.jpg" alt="Тетяна Ксендзова, арт-директорка академії"></span><span class="sc-bt"><b>Академія перукарів</b><small class="sc-gold">Style For You Academy</small></span></div>
       <h2>Навчаємо професії <i>з нуля</i> і беремо на роботу</h2>
-      <a class="ibtn ibtn-learn" href="tel:+380985733992"><img src="img/btn-learn.webp" width="760" height="196" alt="Записатися на навчання" draggable="false"></a>
+      <a class="btn btn-rose nb nb-learn" href="tel:+380985733992">Записатися на навчання</a>
       <p style="margin:calc(18*var(--s)) 0 calc(26*var(--s));opacity:.82">Навчання проходить у салоні, що працює: справжні клієнти, моделі й наставник поруч. Найкращих випускників запрошуємо в команду.</p>
       <div class="why">
         <div><b>Багато практики на моделях</b><span>Кожну стрижку й фарбування відпрацьовуєте на людях, а не лише на манекені.</span></div>
@@ -1490,8 +1496,8 @@ html.shot .fabs.fimg{display:none}
       </div>
       <div class="cert"><span class="cert-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.8-1.5 7.2 5-2.6 5 2.6-1.5-7.2"/><path d="m9.7 9 1.6 1.6 3-3.2"/></svg></span><span class="cert-tx"><small>Окремо по завершенню навчання</small><b>Сертифікат Style For You Academy</b><span>Підтверджує вашу кваліфікацію: його можна показати роботодавцю чи клієнтам.</span></span></div>
       <div class="sc-cta">
-        <a class="ibtn ibtn-kurs" href="tel:+380985733992"><img src="img/btn-kurs.webp" width="760" height="162" alt="Дізнатися про курс. Дзвінок в академію" draggable="false"></a>
-        <a class="ibtn ibtn-ig2" href="https://www.instagram.com/salon_style_for_you/" target="_blank" rel="noopener"><img src="img/btn-ig2.webp" width="760" height="160" alt="Написати в Instagram, @salon_style_for_you" draggable="false"></a>
+        <a class="btn btn-rose nb" href="tel:+380985733992"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Дізнатися про курс</a>
+        <a class="btn btn-line nb" href="https://www.instagram.com/salon_style_for_you/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Написати в Instagram</a>
         <p class="sc-models"><span>✦</span>Шукаємо моделей на навчання: стрижки й фарбування дешевше, ніж у салоні.</p>
       </div>
     </div>
