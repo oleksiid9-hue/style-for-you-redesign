@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Style For You — салон краси та академія перукарів">
-<meta property="og:description" content="Новий дизайн сайту: стрижки, фарбування, біозавивка, барбер-зал і навчання у Вінниці.">
-<meta property="og:url" content="https://oleksiid9-hue.github.io/style-for-you-redesign/">
-<meta property="og:image" content="https://oleksiid9-hue.github.io/style-for-you-redesign/og.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">
+<title>Style For You — редизайн A + C</title>
 <meta name="twitter:card" content="summary_large_image">
-<title>Style For You — салон краси та академія перукарів у Вінниці</title>
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">
+<meta property="og:image" content="https://oleksiid9-hue.github.io/style-for-you-redesign/og.jpg">
+<meta property="og:url" content="https://oleksiid9-hue.github.io/style-for-you-redesign/">
+<meta property="og:description" content="Новий дизайн сайту: стрижки, фарбування, біозавивка, барбер-зал і навчання у Вінниці.">
+<meta property="og:title" content="Style For You — салон краси та академія перукарів">
+<meta property="og:type" content="website">
 <meta name="claude:search" content="Односторінковий сайт салону краси, барбершопу й академії перукарів. Показує послуги, прайс за залами, біозавивку, роботи, команду, курси, відгуки й контакти, з кнопками онлайн-запису. Світлий стиль: слонова кістка, темно-зелений і рожево-мідний акцент, засічковий заголовок.">
 <meta name="description" content="Стрижки, фарбування, біозавивка й барбер-зал у Вінниці на просп. Юності, 44. Академія перукарів і барберів від Тетяни Ксендзової. Онлайн-запис.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -571,6 +571,7 @@ body.bk-lock{overflow:hidden}
 .lk-arr:hover{background:var(--green);color:#fff}
 .lk-prev{left:calc(var(--edge) - 28*var(--s))}.lk-next{right:calc(var(--edge) - 28*var(--s))}}
 @media (max-width:640px){.look{flex-basis:78%}.looks{gap:12px}}
+.hero-collage{position:relative}.hc-sw{position:absolute;left:50%;bottom:calc(14*var(--s));transform:translateX(-50%);display:flex;gap:6px;padding:5px;border-radius:99px;background:rgba(31,58,48,.82);backdrop-filter:blur(4px);z-index:2}.hc-sw button{width:32px;height:32px;border-radius:50%;border:0;background:transparent;color:#f3ece2;font:600 13px/1 var(--bf);cursor:pointer;transition:background .2s,color .2s}.hc-sw button[aria-pressed=true]{background:#c9a25c;color:#1f3a30}.hc-sw button:hover{background:rgba(255,255,255,.18)}#hcImg{transition:opacity .25s}
 </style>
 <style>
 /* телефон: каталог послуг і картки робіт зі свайпом */
@@ -1290,7 +1291,7 @@ html.shot .fabs.fimg{display:none}
       <span><i class="hf-ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.2 5.6L20 9l-4.5 3.8L17 19l-5-3.2L7 19l1.5-6.2L4 9l5.8-.4z"/></svg></i><em>Консультація колориста</em><b>безкоштовно</b></span>
     </div>
   </div>
-  <figure class="hero-collage"><img src="img/hero-collage.jpg" alt="Колаж робіт салону: жіночі й чоловічі стрижки, блонд, біозавивка, макіяж" fetchpriority="high"></figure>
+  <figure class="hero-collage"><img id="hcImg" src="img/hero-collage.jpg" alt="Колаж робіт салону: жіночі й чоловічі стрижки, блонд, біозавивка, макіяж" fetchpriority="high"><div class="hc-sw" role="group" aria-label="Варіанти колажу"><button type="button" aria-pressed="true" data-src="img/hero-collage.jpg" aria-label="Колаж 1">1</button><button type="button" aria-pressed="false" data-src="img/collage/c-para.jpg" aria-label="Колаж 2">2</button><button type="button" aria-pressed="false" data-src="img/collage/c-grid.jpg" aria-label="Колаж 3">3</button><button type="button" aria-pressed="false" data-src="img/collage/c-circles.jpg" aria-label="Колаж 4">4</button></div></figure>
 </section>
 
 <!-- чоловікам -->
@@ -1798,5 +1799,6 @@ document.addEventListener('click',e=>{const b=e.target.closest('.lk-th button');
 const a=e.target.closest('.lk-arr');if(a){const L=document.querySelector('.looks'),c=L.querySelector('.look:not([hidden])');L.scrollBy({left:+a.dataset.d*(c?c.offsetWidth+18:300)*2,behavior:'smooth'});return}
 if(e.target.closest('[data-men]'))document.querySelector('.works .tab[data-f=m]')?.click();});
 </script>
+<script>(function(){var im=document.getElementById("hcImg");if(!im)return;var bs=document.querySelectorAll(".hc-sw button");bs.forEach(function(b){var pre=new Image();pre.src=b.dataset.src;b.addEventListener("click",function(){if(b.getAttribute("aria-pressed")==="true")return;bs.forEach(function(x){x.setAttribute("aria-pressed",x===b)});im.style.opacity=0;setTimeout(function(){im.src=b.dataset.src;im.onload=function(){im.style.opacity=1}},200)})})})();</script>
 </body>
 </html>
