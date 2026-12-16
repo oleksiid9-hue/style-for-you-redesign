@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Style For You — редизайн A + C</title>
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">
 <meta property="og:image" content="https://oleksiid9-hue.github.io/style-for-you-redesign/og.jpg">
@@ -11,6 +10,7 @@
 <meta property="og:description" content="Новий дизайн сайту: стрижки, фарбування, біозавивка, барбер-зал і навчання у Вінниці.">
 <meta property="og:title" content="Style For You — салон краси та академія перукарів">
 <meta property="og:type" content="website">
+<title>Style For You — салон краси та академія перукарів у Вінниці</title>
 <meta name="claude:search" content="Односторінковий сайт салону краси, барбершопу й академії перукарів. Показує послуги, прайс за залами, біозавивку, роботи, команду, курси, відгуки й контакти, з кнопками онлайн-запису. Світлий стиль: слонова кістка, темно-зелений і рожево-мідний акцент, засічковий заголовок.">
 <meta name="description" content="Стрижки, фарбування, біозавивка й барбер-зал у Вінниці на просп. Юності, 44. Академія перукарів і барберів від Тетяни Ксендзової. Онлайн-запис.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1664,7 +1664,7 @@ html.shot .fabs.fimg{display:none}
 </footer>
 
 <nav class="fabs fimg fsplit" id="fabs" aria-label="Швидкий перехід">
-  <a class="f-book" href="https://bookon.ua/s/salon_style_for_you" target="_blank" rel="noopener" aria-label="Салон — записатися онлайн"><img src="img/fab-salon.webp" alt="" draggable="false"></a>
+  <a class="f-book" href="#about" aria-label="Салон — про салон"><img src="img/fab-salon.webp" alt="" draggable="false"></a>
   <a class="f-learn" href="#school" aria-label="Академія — навчання"><img src="img/fab-akad.webp" alt="" draggable="false"></a>
 </nav>
 
@@ -1697,7 +1697,7 @@ addEventListener('scroll',fabCheck,{passive:true}); addEventListener('resize',fa
 (function(){var bk=document.getElementById('bk'),fr=bk.querySelector('iframe'),last;
 function op(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();last=e.currentTarget;if(!fr.src)fr.src=fr.dataset.src;bk.classList.add('on');document.body.classList.add('bk-lock');bk.querySelector('.bk-x').focus()}
 function cl(){bk.classList.remove('on');document.body.classList.remove('bk-lock');if(last)last.focus()}
-document.querySelectorAll('a[href*="bookon.ua"]:not(.bk a),.fabs .f-book').forEach(function(a){a.addEventListener('click',op)});
+document.querySelectorAll('a[href*="bookon.ua"]:not(.bk a)').forEach(function(a){a.addEventListener('click',op)});
 bk.querySelector('.bk-x').addEventListener('click',cl);
 bk.addEventListener('click',function(e){if(e.target===bk)cl()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&bk.classList.contains('on'))cl()});})();
